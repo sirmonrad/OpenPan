@@ -1,0 +1,61 @@
+id,stage,objects,qty,description,route,source,usd_each_low,usd_each_high,basis
+A01,back,chassis,1,Compact chassis 168 wide,MJF PA12 black trial then ream,JLC3DP,55,160,allowance
+A02,back,back,1,Compact door with idler cheeks and integral standoffs,MJF PA12 black trial,JLC3DP,18,60,allowance
+A03,back,gate,1,79 x 47 x 3 rail and aperture plate,Mill flat black finish after deburring,Xometry,65,200,allowance
+A04,back,pressure_plate,1,76 x 33 x 1.5 R2 plate,Polished metal blank finish and inspect,Xometry,20,65,allowance
+A05,back,door_seal,1,Die cut opaque sheet 0.6 installed,Trial 0.8 foam,McMaster,4,12,allowance
+A06,back,pad_0 pad_1 pad_2 pad_3,4,12 x 6 x 3.36 installed,Compliant foam offcuts,McMaster,0.5,2,allowance
+A07,back,cassette_pad_-1 cassette_pad_1,2,9 x 3 x 5.5 installed,Compliant foam offcuts,McMaster,0.5,2,allowance
+A08,back,feed_pin,1,Diameter 2 x 60 smooth shaft,Ground stainless cut and deburr,McMaster,2,8,allowance
+A09,back,wind_pin,1,Diameter 3 x 64 measuring shaft,Ground nonmagnetic stock check magnetic bias,McMaster,2,8,allowance
+A10,back,idler_pin,1,Diameter 1.5 x 43,Ground stainless stock,McMaster,2,8,allowance
+A11,back,feed_guide,1,Free feed sleeve diameter 7,Turn POM or precision print for fit,Local,8,35,allowance
+A12,back,wind_guide idler,2,Matched metering and idler rollers per STEP,Turn and finish compliant contact bands,Local,15,55,allowance
+A13,back,take_up wind_knob index rewind,4,Spool and manual controls per STEP,Opaque nylon trial parts,JLC3DP,4,15,allowance
+A14,back,drive,1,6 across flats hex shaft length 65,Cut to length clear lower journal,McMaster,3,12,allowance
+A15,back,wind_felt meter_felt rewind_felt,3,Face seals 0.5 installed,Black felt sheet cut to STEP,McMaster,1,4,allowance
+A16,back,grip thumb,2,Hollow grip and rear thumb pad,PA12 grip and compliant pad,JLC3DP,8,28,allowance
+A17,back,foot_-1 foot_1,2,26 x 28 feet 4 thick,Cut or print black elastomer,Local,1,5,allowance
+A18,back,,1,Opaque tape and removable adhesive plus shaft retainers,Fit and leak test,Local,8,24,allowance
+A19,back,,4,M3 x 6 low head gate screws head <=5.6 x 1.4,Check actual head and seat before cutting,McMaster,0.5,3,allowance
+A20,back,,4,M3 x 8 back screws,Check seat and threads,McMaster,0.3,1,allowance
+A21,back,,2,M3 x 8 grip screws head <=5.9 x 1.3,Fit before cassette,McMaster,0.5,3,allowance
+A22,back,,1,Donor cassette plus scrap 135 film,Reuse processed strip for dry trials,Local,0,8,allowance
+A23,back,,1,Opaque removable bore seals for unused shafts and board edges,Check no open light paths,Local,2,6,allowance
+B01,optics,lens_board,1,82 x 58 x 4 board with 54 trial bore,Machine after donor measurement,Xometry,25,90,allowance
+B02,optics,press_adapter,1,Trial annulus 64 OD 54 ID x 20.6,Recalculate before machining,Xometry,30,120,allowance
+B03,optics,,1,Mamiya Press 50 mm f6.3 complete shutter lens,Prefer borrowed sample,Kamerastore+UsedPhotoPro,359,384.19,reference
+B04,optics,,1,Press receiver with lock from parts body,Confirm donor flange and lock by photograph,Donor,79.90,79.90,reference
+B05,optics,,1,Mount retention and support bracket including receiver fasteners,Measure donor and design before live use,Local,,,quote
+B06,optics,,4,M3 x 6 board screws nominal,Verify usable threads in 3 mm web,McMaster,0.3,1,allowance
+B07,optics,,1,Shim stock set including 0.01 and 0.05,Measure actual stack,McMaster,10,40,allowance
+B08,optics,,1,Lens timing and condition service,Obtain estimate after inspection,Local,,,quote
+C01,bench,,1,Set of three printed calibration fixtures,Print matte opaque stock,Local,6,24,allowance
+C02,bench,,1,73 x 31 x 2 ground glass finished edges,Measure thickness before backing,Local,15,55,allowance
+C03,bench,,1,Depth indicator with stand and gauge blocks,Borrow calibrated tools,Local,,,quote
+C04,bench,,1,5x or higher magnifier and incident meter plus release cable,Borrow for live trial,Local,,,quote
+C05,bench,,1,Kentmere 400 135-36 test roll,Price per test roll,Freestyle,8.99,8.99,listing
+C06,bench,,1,Develop only request uncut negatives,Starting price per roll confirm uncut,Darkroom,11,11,listing
+D01,masks,blade_feed blade_wind,2,Blackened 0.25 leaf with sleeve,Recalculate edge using exit pupil,Local,12,45,allowance
+D02,masks,shaft_feed shaft_wind,2,Diameter 1.6 x 62.5 mask shaft,Ground stock,McMaster,3,9,allowance
+D03,masks,lever_feed lever_wind,2,12 mm lever,Print for fit,Local,1,5,allowance
+D04,masks,shaft_seal_-1 shaft_seal_1,2,2.2 ID felt 0.5 installed,Cut black felt,McMaster,1,4,allowance
+D05,masks,,4,Normally open endpoint contact with adjustable bracket,Trial microswitch before fixture design,DigiKey,3,10,allowance
+D06,masks,,2,Detent or lever clamp plus bushing if required,Develop from measured play,Local,,,quote
+E01,finder,bridge hood,2,Integrated top optical enclosure,Print opaque and inspect,JLC3DP,12,38,allowance
+E02,finder,splitter,1,18 x 12 x 1 partially reflective plate,Request cutoff and spectral data,Edmund,,,quote
+E03,finder,mirror,1,18 x 12 x 1 first surface mirror,Custom cut and protect coating,Edmund,,,quote
+E04,finder,pivot rocker,2,Movable carrier and follower trial,Precision fit no driven load,Local,6,35,allowance
+E05,finder,,2,M3 x 12 bridge screws,Confirm 9.3 through and 4 blind before tapping,McMaster,0.3,1,allowance
+E06,finder,,1,Optical fixture plus hood attachment and baffles,Temporary fixture before final design,Local,,,quote
+F01,panel,board,1,84 x 38 x 1.6 panel PCB,Prototype batch allowance,JLCPCB,5,30,allowance
+F02,panel,iso aperture compensation,3,6 x 6 tactile height 8.5 lead pitch 6.5 x 4.5,Confirm height and continuity,DigiKey,0.3,2,allowance
+F03,panel,cover,1,Compact 90 x 44 panel cover,Print and check key travel,JLC3DP,6,23,allowance
+F04,panel,display,1,SSD1306 128x64 3.3V I2C,External bench example only confirm address and fit,OLED,17.50,17.50,listing
+F05,panel,,1,Original Raspberry Pi Pico without headers,USB bench supply,Pico,4,4,listing
+F06,panel,,1,BH1750 breakout,External incident sensor,Lux,4.50,4.50,listing
+F07,panel,,1,AS5600 breakout,External bench only stock unavailable in snapshot,Encoder,5.95,5.95,reference
+F08,panel,,1,Diametric magnet and temporary shaft fixture,Check gap and pull,DigiKey,5,20,allowance
+F09,panel,,1,GP14 switch plus harness diffuser USB cable and bus pull-ups,Short leads and insulation,DigiKey,8,30,allowance
+F10,panel,,4,M2.5 x 12 cover screws,Check 8.8 through and 3.8 blind pilot,McMaster,0.3,1,allowance
+F11,panel,,1,Encoder carrier and display restraint,External until stack verified,Local,,,quote

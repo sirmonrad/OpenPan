@@ -1,0 +1,9 @@
+scope,priced_line_count,subtotal_low_USD,subtotal_high_USD,unpriced_ids
+back,23,263.2,888,
+optics,6,505.10,718.09,B05 B08
+bench,4,40.99,98.99,C03 C04
+masks,5,46,166,D06
+finder,3,36.6,148,E02 E03 E06
+panel,10,58.05,144.95,F11
+first-roll,33,809.29,1705.08,B05 B08 C03 C04
+all,51,949.94,2164.03,B05 B08 C03 C04 D06 E02 E03 E06 F11

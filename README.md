@@ -2,7 +2,13 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**OpenPan 0.6 · compact body study.** The new layout combines framing and rangefinding in one housing and adds a ribbed grip, thumb support and lower rear controls. The 51-part CAD assembly measures 168 × 95.3 × 74.7 mm with the adapter blank and no lens. Physical fit and optical performance still need bench testing.
+**OpenPan 0.7 · first-roll build pack.** Start with a manual panoramic back. The package reconciles all 51 CAD objects with sourcing notes, includes three printable calibration tools and defines checks before loading fresh film. The donor receiver and load-bearing joint remain unverified.
+
+[Build pack](build07/README.md) · [Parts and costs](build07/bom.csv) · [Inspection drawings](build07/drawings.pdf) · [Assembly guide](build07/assembly.md) · [Risk register](build07/review.md)
+
+## Compact body · 0.6
+
+The new layout combines framing and rangefinding in one housing and adds a ribbed grip, thumb support and lower rear controls. The 51-part CAD assembly measures 168 × 95.3 × 74.7 mm with the adapter blank and no lens. Physical fit and optical performance still need bench testing.
 
 [Compact build guide](compact/README.md) · [Panorama STEP](compact/out/panorama.step) · [Standard STEP](compact/out/standard.step) · [Revised body meshes](compact/out)
 
