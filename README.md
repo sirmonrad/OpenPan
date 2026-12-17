@@ -2,7 +2,11 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**Phase 0 · feasibility study.** The calculations run today. The camera has yet to expose its first roll. No fabrication files or verified lens adapters are available yet.
+**OpenPan 0.1 · mechanical fit study.** The first 16-part assembly is ready for CAD review and scrap-film experiments. Physical fit, light sealing and optical performance remain unverified.
+
+[Explore the prototype](cad/README.md) · [Download STEP](cad/out/OpenPan.step) · [Browse part meshes](cad/out)
+
+![OpenPan exploded mechanical assembly](cad/assembly.png)
 
 ![Mixed format film strip with distances between frame centres](docs/spacing.svg)
 
