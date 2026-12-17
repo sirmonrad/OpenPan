@@ -2,11 +2,15 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**OpenPan 0.4 · exposure controls and motor experiments.** A rear panel adds three physical keys and a shutter-speed recommendation from an external incident sensor. The camera still uses manual exposure and a fixed 65 mm gate. Motor testing is separate and disabled by default.
+**OpenPan 0.5 · dual-format bench prototype.** Two pivoting masks select standard or panoramic framing. The Pico reads the lever positions, shows the finder cue and calculates film travel for the next frame. Advance and shutter release remain manual.
 
-[Panel and build guide](controller/README.md) · [Installed STEP](controller/installed.step) · [KiCad board](controller/panel.kicad_pcb) · [Motor trial](controller/drive.md)
+[Build and calibration guide](formats/README.md) · [Standard STEP](formats/out/standard.step) · [Panorama STEP](formats/out/panorama.step) · [Dual-format firmware](electronics/dual.py)
 
-![Rear view of the manual camera with experimental controls](controller/installed.png)
+![Standard and panoramic mask positions viewed from the lens side](formats/positions.png)
+
+**Check projected edges before live use.** The blade dimensions depend on an assumed exit pupil. [Shadow estimates](formats/shadow.csv) show possible overlap with some lenses.
+
+[Exposure controls](controller/README.md) · [KiCad board](controller/panel.kicad_pcb) · [Single-format motor trial](controller/drive.md)
 
 [Finder study](finder/README.md) · [Film encoder](electronics/README.md) · [Manual film back](cad/README.md)
 

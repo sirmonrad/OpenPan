@@ -38,6 +38,34 @@ def draw(triangle, color):
     rgb[y:end_y, x:end_x][use] = np.array(color)*shade
 
 
+if "--masks" in sys.argv:
+    from PIL import ImageDraw, ImageFont
+    sys.path.insert(0, str(OUT.parents[1]/"formats"))
+    from masks import moving
+    eye = unit(np.array([.22, .39, 1]))
+    right = unit(np.cross([0, 1, 0], eye))
+    basis = np.array([right, np.cross(right, eye), eye]).T
+    gate = build()["gate"]
+    for column, angle in enumerate((0, 90)):
+        for name, solid in {"gate":gate, **moving(angle)}.items():
+            color = (54,91,110)
+            if name.startswith("blade"):
+                color = (255,150,61)
+            if name.startswith("lever"):
+                color = (56,179,173)
+            vertices, faces = solid.tessellate(.03, .15)
+            xyz = np.array([v.toTuple() for v in vertices])
+            projected = xyz @ basis * 19 + [900+1800*column, 890, 0]
+            for face in faces:
+                draw(projected[list(reversed(face))], color)
+    image = Image.fromarray(rgb[:1810]).resize((1800,905), Image.Resampling.LANCZOS)
+    labels = ImageDraw.Draw(image)
+    font = ImageFont.truetype("DejaVuSans.ttf", 36)
+    for x, text in [(450, "36 mm   /   levers inward"), (1350, "65 mm   /   levers forward")]:
+        labels.text((x, 62), text, font=font, anchor="mm", fill="#183847")
+    image.save(OUT.parents[1]/"formats"/"positions.png")
+    sys.exit()
+
 panel = "--panel" in sys.argv
 installed = panel or "--finder" in sys.argv
 parts = build()
