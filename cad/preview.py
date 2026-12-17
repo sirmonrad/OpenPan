@@ -38,18 +38,18 @@ def draw(triangle, color):
 
 
 for name, solid in build().items():
-    offsets = dict(back=-136, pressure_plate=-92, gate=-44, lens_board=55)
-    dz = -110 if name.startswith("pad") else offsets.get(name, 0)
+    offsets = dict(back=-146, door_seal=-129, pressure_plate=-88, gate=-42, lens_board=27, press_adapter=40, idler=-97, idler_pin=-97)
+    dz = -110 if "pad" in name else offsets.get(name, 0)
     color = (54, 91, 110)
-    if name in ("gate", "wind_knob", "take_up"):
+    if name in ("gate", "wind_knob", "take_up", "index", "rewind", "door_seal"):
         color = (255, 150, 61)
-    elif name in ("pressure_plate", "lens_board") or name.endswith("guide"):
+    elif name in ("pressure_plate", "lens_board", "press_adapter") or name.endswith("guide"):
         color = (56, 179, 173)
     elif name == "back":
         color = (124, 151, 164)
     vertices, faces = solid.tessellate(.03, .15)
     xyz = np.array([v.toTuple() for v in vertices]) + [0, 0, dz+26]
-    projected = xyz @ basis * 10.5 + [1800, 1100, 0]
+    projected = xyz @ basis * 9.6 + [1800, 1100, 0]
     for face in faces:
         draw(projected[list(reversed(face))], color)
 Image.fromarray(rgb).resize((1800, 1100), Image.Resampling.LANCZOS).save(OUT.parent/"assembly.png")

@@ -2,7 +2,7 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**OpenPan 0.1 · mechanical fit study.** The first 16-part assembly is ready for CAD review and scrap-film experiments. Physical fit, light sealing and optical performance remain unverified.
+**OpenPan 0.2 · manual transport study.** The 27-part assembly adds cassette supports, rewind, a film-driven measuring dial, seals and a Mamiya Press adapter blank. [Calibrate the transport and lens seat](cad/README.md#measure-film-travel) before live-film trials. Physical fit, light sealing and optical performance remain unverified.
 
 [Explore the prototype](cad/README.md) · [Download STEP](cad/out/OpenPan.step) · [Browse part meshes](cad/out)
 
