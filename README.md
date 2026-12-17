@@ -2,11 +2,13 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**OpenPan 0.3 · finder and film travel experiments.** A removable dual-format framing guide and adjustable coincidence rangefinder sit on the manual film back. The mirror is manually adjusted pending measurements for the lens cam. The 65 mm gate remains fixed.
+**OpenPan 0.4 · exposure controls and motor experiments.** A rear panel adds three physical keys and a shutter-speed recommendation from an external incident sensor. The camera still uses manual exposure and a fixed 65 mm gate. Motor testing is separate and disabled by default.
 
-[Finder study](finder/README.md) · [Installed STEP](finder/out/installed.step) · [Pico wiring and firmware](electronics/README.md) · [Manual film back](cad/README.md)
+[Panel and build guide](controller/README.md) · [Installed STEP](controller/installed.step) · [KiCad board](controller/panel.kicad_pcb) · [Motor trial](controller/drive.md)
 
-![OpenPan with its experimental finder installed](finder/installed.png)
+![Rear view of the manual camera with experimental controls](controller/installed.png)
+
+[Finder study](finder/README.md) · [Film encoder](electronics/README.md) · [Manual film back](cad/README.md)
 
 CAD checks and host simulations pass. The optics, mechanism and electronics still need physical testing. Use scrap film first.
 

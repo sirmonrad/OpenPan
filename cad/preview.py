@@ -38,12 +38,17 @@ def draw(triangle, color):
     rgb[y:end_y, x:end_x][use] = np.array(color)*shade
 
 
-installed = "--finder" in sys.argv
+panel = "--panel" in sys.argv
+installed = panel or "--finder" in sys.argv
 parts = build()
 if installed:
     sys.path.insert(0, str(OUT.parents[1]/"finder"))
     from rig import rig
     parts.update(rig())
+    if panel:
+        sys.path.insert(0, str(OUT.parents[1]/"controller"))
+        from housing import pod
+        parts.update(pod())
 
 for name, solid in parts.items():
     offsets = dict(back=-146, door_seal=-129, pressure_plate=-88, gate=-42, lens_board=27, press_adapter=40, idler=-97, idler_pin=-97)
@@ -59,8 +64,12 @@ for name, solid in parts.items():
         dz = 0
         if name in ("mirror", "splitter"):
             color = (122, 224, 217)
-        if name in ("pivot", "rocker"):
+        if name in ("pivot", "rocker", "iso", "aperture", "compensation"):
             color = (255, 150, 61)
+    if name == "display":
+        color = (15, 29, 34)
+    if name == "cover":
+        color = (46, 118, 128)
     vertices, faces = solid.tessellate(.03, .15)
     xyz = np.array([v.toTuple() for v in vertices]) + [0, 0, dz+26]
     if installed:
@@ -68,4 +77,4 @@ for name, solid in parts.items():
     projected = xyz @ basis * (11.8 if installed else 9.6) + [1800, 1100, 0]
     for face in faces:
         draw(projected[list(reversed(face))], color)
-Image.fromarray(rgb).resize((1800, 1100), Image.Resampling.LANCZOS).save(OUT.parents[1]/"finder"/"installed.png" if installed else OUT.parent/"assembly.png")
+Image.fromarray(rgb).resize((1800, 1100), Image.Resampling.LANCZOS).save(OUT.parents[1]/("controller" if panel else "finder")/"installed.png" if installed else OUT.parent/"assembly.png")
