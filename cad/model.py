@@ -22,6 +22,8 @@ class Design:
     bore: float = 54
     spool_x: float = 63
     roller_x: float = 45
+    gate_screw_y: float = 20
+    gate_pilot: float = 2.5
 
 
 def box(w, h, d, x=0, y=0, z=0):
@@ -50,7 +52,7 @@ def build(p=Design()):
     parts = {}
     signs = list(product((-1, 1), repeat=2))
     board_holes = [(37*i, 24*j) for i, j in signs]
-    gate_holes = [(36*i, 20*j) for i, j in signs]
+    gate_holes = [(36*i, p.gate_screw_y*j) for i, j in signs]
     back_holes = [((p.width/2-3)*i, 22*j) for i, j in signs]
     # Open rear cavity, 3 mm front web and integral pillars for gate screws.
     d = p.front
@@ -59,7 +61,7 @@ def build(p=Design()):
     body = body.cut(box(68, 34, 6, z=d-1))
     for x, y in gate_holes:
         body = body.union(box(7, 7, d-6, x, y, d/2))
-    body = drill(body, gate_holes, 1.25, 10, 2)
+    body = drill(body, gate_holes, p.gate_pilot/2, 10, 2)
     body = drill(body, board_holes, 1.25, 6, d-5)
     body = drill(body, back_holes, 1.25, 11, -6)
     board = box(82, 58, 4, z=d+2).edges("|Z").fillet(4)

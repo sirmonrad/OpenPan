@@ -2,6 +2,12 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
+**OpenPan 0.8 · manufacturing trial.** A fixed 65 × 24 mm prototype tests a two-sheet film gate against a machined alternative. The sub-$500 body target remains unverified. No physical roll has been tested.
+
+[Start the build](manufacture/README.md) · [Manual STEP](manufacture/out/manual.step) · [Quote worksheet](manufacture/quotes.csv) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+
+The 0.8 chassis and gate use a new M2.5 pattern. Use this pair together. The 0.7 instructions still cover film handling, calibration and donor inspection.
+
 **OpenPan 0.7 · first-roll build pack.** Start with a manual panoramic back. The package reconciles all 51 CAD objects with sourcing notes, includes three printable calibration tools and defines checks before loading fresh film. The donor receiver and load-bearing joint remain unverified.
 
 [Build pack](build07/README.md) · [Parts and costs](build07/bom.csv) · [Inspection drawings](build07/drawings.pdf) · [Assembly guide](build07/assembly.md) · [Risk register](build07/review.md)
@@ -56,4 +62,4 @@ The first command prints the gate diagonal and horizontal angles, then regenerat
 
 The most useful first contribution is a measured lens sample. Follow [the bench protocol](docs/bench.md), include uncertainty and a link to a full-frame scan, and submit a pull request with a new row in the log. Report failures too. Keep third-party CAD out of the tree unless its provenance and redistribution terms are documented.
 
-OpenPan is independent of Hasselblad and Fujifilm. Proposed licences for original contributions are CERN-OHL-S-2.0 for hardware, GPL-3.0-only for software and CC BY-SA 4.0 for documentation. These remain proposals pending maintainer adoption. No project-wide licence has been granted yet.
+OpenPan is independent of Hasselblad and Fujifilm. [Licensing](LICENSE.md) covers original hardware under CERN-OHL-S-2.0, software under GPL-3.0-only and documentation under CC BY-SA 4.0, with shared modules and third-party material identified separately.
