@@ -1,0 +1,8 @@
+lens,focal_mm,max_f_number,horizontal_deg,path,evidence,next_check,status
+Mamiya Press Sekor,50,6.3,66.05,retain leaf shutter and helicoid,https://www.cameramanuals.org/mamiya_pdf/mamiya_universal_lenses.pdf,measure registration and rear clearance through focus,first bench candidate
+Bronica ETR,50,2.8,66.05,verify exact shutter variant and controller,https://www.panomicron.com/projects,measure corner falloff and verify electrical requirements before powering,unverified
+Mamiya 645,45,2.8,71.68,external test shutter then body shutter,nominal focal length only,identify exact version and test corner resolution,unverified
+Pentax 645,45,2.8,71.68,body shutter,nominal focal length only,check aperture actuation and rear clearance,unverified
+Mamiya TLR taking lens,55,4.5,61.16,leaf shutter plus focusing stage,nominal focal length only,measure extension and board fit,unverified
+Schneider Super Angulon,47,5.6,69.33,select leaf shutter version,nominal focal length only,verify specific variant and infinity clearance,unverified
+Hasselblad XPan,45,4,71.68,body shutter,http://xpan.free.fr/HTMLobj-637/X_Catalogue_English.pdf,reference field only,benchmark
