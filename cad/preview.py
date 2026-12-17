@@ -1,4 +1,5 @@
 """Orthographic exploded rear view using a software depth buffer."""
+import sys
 import numpy as np
 from PIL import Image
 from model import OUT, build
@@ -37,7 +38,14 @@ def draw(triangle, color):
     rgb[y:end_y, x:end_x][use] = np.array(color)*shade
 
 
-for name, solid in build().items():
+installed = "--finder" in sys.argv
+parts = build()
+if installed:
+    sys.path.insert(0, str(OUT.parents[1]/"finder"))
+    from rig import rig
+    parts.update(rig())
+
+for name, solid in parts.items():
     offsets = dict(back=-146, door_seal=-129, pressure_plate=-88, gate=-42, lens_board=27, press_adapter=40, idler=-97, idler_pin=-97)
     dz = -110 if "pad" in name else offsets.get(name, 0)
     color = (54, 91, 110)
@@ -47,9 +55,17 @@ for name, solid in build().items():
         color = (56, 179, 173)
     elif name == "back":
         color = (124, 151, 164)
+    if installed:
+        dz = 0
+        if name in ("mirror", "splitter"):
+            color = (122, 224, 217)
+        if name in ("pivot", "rocker"):
+            color = (255, 150, 61)
     vertices, faces = solid.tessellate(.03, .15)
     xyz = np.array([v.toTuple() for v in vertices]) + [0, 0, dz+26]
-    projected = xyz @ basis * 9.6 + [1800, 1100, 0]
+    if installed:
+        xyz -= [0, 25, 40]
+    projected = xyz @ basis * (11.8 if installed else 9.6) + [1800, 1100, 0]
     for face in faces:
         draw(projected[list(reversed(face))], color)
-Image.fromarray(rgb).resize((1800, 1100), Image.Resampling.LANCZOS).save(OUT.parent/"assembly.png")
+Image.fromarray(rgb).resize((1800, 1100), Image.Resampling.LANCZOS).save(OUT.parents[1]/"finder"/"installed.png" if installed else OUT.parent/"assembly.png")
