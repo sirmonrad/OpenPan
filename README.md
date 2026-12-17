@@ -2,7 +2,15 @@
 
 An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
 
-**OpenPan 0.5 · dual-format bench prototype.** Two pivoting masks select standard or panoramic framing. The Pico reads the lever positions, shows the finder cue and calculates film travel for the next frame. Advance and shutter release remain manual.
+**OpenPan 0.6 · compact body study.** The new layout combines framing and rangefinding in one housing and adds a ribbed grip, thumb support and lower rear controls. The 51-part CAD assembly measures 168 × 95.3 × 74.7 mm with the adapter blank and no lens. Physical fit and optical performance still need bench testing.
+
+[Compact build guide](compact/README.md) · [Panorama STEP](compact/out/panorama.step) · [Standard STEP](compact/out/standard.step) · [Revised body meshes](compact/out)
+
+![OpenPan compact body, CAD render without a lens](compact/front.png)
+
+## Dual-format bench · 0.5
+
+Two pivoting masks select standard or panoramic framing. The Pico reads the lever positions, shows the finder cue and calculates film travel for the next frame. Advance and shutter release remain manual. The compact body requires a separate encoder fit check.
 
 [Build and calibration guide](formats/README.md) · [Standard STEP](formats/out/standard.step) · [Panorama STEP](formats/out/panorama.step) · [Dual-format firmware](electronics/dual.py)
 
