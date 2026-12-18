@@ -6,7 +6,7 @@ import os
 import tempfile
 
 root=Path(__file__).resolve().parents[1]
-for suite in ("tools","electronics","finder","formats","cad","manufacture"):
+for suite in ("tools","electronics","finder","formats","cad","manufacture","classic"):
     print("Checking",suite,flush=True)
     subprocess.run([sys.executable,"-m","unittest","discover","-s",suite],cwd=root,check=True)
 for path in ("build07/audit.py","manufacture/cost.py"):
