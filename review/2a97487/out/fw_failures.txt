@@ -1,0 +1,15 @@
+test_dual_ignores_meter_calibration (review.2a97487.analysis.fw_failures.Loop.test_dual_ignores_meter_calibration) ... ok
+test_single_slow_loop_stops_the_application (review.2a97487.analysis.fw_failures.Loop.test_single_slow_loop_stops_the_application)
+One 45 ms loop gap while stationary (e.g. a GC pause) ends dual.run(). ... STOP LOST REFERENCE
+ok
+test_bright_sun_is_out_of_range (review.2a97487.analysis.fw_failures.Metering.test_bright_sun_is_out_of_range) ... ok
+test_exposure_count_is_user_asserted (review.2a97487.analysis.fw_failures.StateMachine.test_exposure_count_is_user_asserted) ... ok
+test_film_relaxation_after_stop_faults (review.2a97487.analysis.fw_failures.StateMachine.test_film_relaxation_after_stop_faults) ... ok
+test_mask_bump_while_ready_faults (review.2a97487.analysis.fw_failures.StateMachine.test_mask_bump_while_ready_faults) ... ok
+test_mixed_pitches (review.2a97487.analysis.fw_failures.StateMachine.test_mixed_pitches) ... ok
+test_overshoot_is_unrecoverable (review.2a97487.analysis.fw_failures.StateMachine.test_overshoot_is_unrecoverable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

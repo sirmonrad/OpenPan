@@ -1,0 +1,223 @@
+{
+ "focus_budget_50_6.3": {
+  "contributors_mm": {
+   "film flatness in gate (pressure plate, curl) 1-sigma": 0.02,
+   "registration after shim calibration (granularity 0.05 -> uniform +-0.025) 1-sigma": 0.0144,
+   "measurement of register on ground glass 1-sigma": 0.01,
+   "PA12 thermal over +-15 K about calibration (26 mm path, 1.0e-4/K) 1-sigma": 0.0225,
+   "PA12 moisture 0.1% swelling on 26 mm 1-sigma": 0.015,
+   "mount reseat repeatability 1-sigma": 0.01,
+   "board/lens moment tilt at film edge (0.3 mrad x 32.5 mm) 1-sigma": 0.0056
+  },
+  "rss_1sigma_mm": 0.0397,
+  "two_sigma_mm": 0.0793,
+  "allowance_f6.3_c0.030_mm": 0.189,
+  "allowance_f6.3_c0.015_mm": 0.0945,
+  "allowance_f4_c0.015_mm": 0.06
+ },
+ "registration_monte_carlo": {
+  "n": 200000,
+  "p95_abs_mm": 0.0786,
+  "p99_abs_mm": 0.1016,
+  "fraction_within_f6.3_c0.030 (0.189)": 1.0,
+  "fraction_within_f6.3_c0.015 (0.0945)": 0.9829,
+  "fraction_within_f4_c0.015 (0.060)": 0.8597,
+  "fraction_within_f4_c0.010 (0.040)": 0.6691,
+  "note": "Assumed PA12 CTE 1.0e-4/K over a 26 mm printed path; worst case thermal alone is 0.039 mm for 15 K; aluminium (23e-6/K) would be 0.0090 mm."
+ },
+ "lens_moment": {
+  "static_Nm": 0.209,
+  "dynamic_3g_Nm": 0.628,
+  "tilt_limit_mrad_for_0.03mm_at_32.5mm": 0.923,
+  "tilt_limit_mrad_for_0.03mm_at_12mm": 2.5
+ },
+ "front_web_rotation": {
+  "assumptions": "two 3 mm PA12 strips, 8.5 mm span, 100 mm effective length, fixed-guided, E=1.7 GPa",
+  "couple_force_N": 4.93,
+  "static_rotation_mrad": 0.031,
+  "dynamic_3g_rotation_mrad": 0.0931,
+  "edge_defocus_3g_mm_at_32.5": 0.00303,
+  "conclusion": "Plate bending is not limiting; the screw joints (M3 thread-formed into 3 mm PA12, bonded adapter) and creep of preload are, and cannot be computed without test data."
+ },
+ "mask_focus_shift": {
+  "extension_at_1m_50mm_mm": 2.632,
+  "note": "Exit pupil moves forward by the helicoid extension; with z=5 mm the projected edge position changes by 18*z*(1/(D-z)-1/(D+ext-z)) mm.",
+  "edge_change_D30_mm": 0.343,
+  "edge_change_D40_mm": 0.18
+ },
+ "metering": {
+  "saturation_lux": 54612,
+  "EV100_at_saturation (C=250 incident)": 14.42,
+  "EV100_sunny_16": 15,
+  "direct_sun_lux_typ": "~100000",
+  "note": "MTreg reduction to 31 extends range ~2.2x (datasheet); not implemented in panel.py."
+ }
+}
+{
+ "roller_radius_mm": 5.3317,
+ "travel_sensitivity_mm_per_mm_radius_for_67mm": 12.566,
+ "radius_window_for_+-0.5mm": 0.0398,
+ "full_wrap_neutral_axis_offset_t=0.11_mm": 0.691,
+ "full_wrap_neutral_axis_offset_t=0.125_mm": 0.785,
+ "full_wrap_neutral_axis_offset_t=0.14_mm": 0.88,
+ "POM_thermal_30K_mm_per_frame": 0.221,
+ "slip_for_0.5mm_error_percent": 0.75,
+ "AS5600_lsb_mm": 0.0082,
+ "AS5600_INL_1deg_mm": 0.0931,
+ "gap_monte_carlo": {
+  "65-65": {
+   "mean_gap": 2.162,
+   "p_overlap(gap<0)": 0.0,
+   "p_gap<0.5": 0.0,
+   "p_gap>3.5": 0.0
+  },
+  "36-36": {
+   "mean_gap": 2.094,
+   "p_overlap(gap<0)": 0.0,
+   "p_gap<0.5": 0.0,
+   "p_gap>3.5": 0.0
+  },
+  "mixed_random": {
+   "mean_gap": 2.129,
+   "p_overlap(gap<0)": 0.0,
+   "p_gap<0.5": 0.0,
+   "p_gap>3.5": 0.0
+  }
+ },
+ "cassette_drag_N_assumed": "0.1-0.3",
+ "wind_torque_at_D21_Nmm_for_0.3N": 3.15
+}
+{
+ "usable_1380mm": {
+  "pans_67": 20,
+  "36x24_38": 36,
+  "mixed_half": 26
+ },
+ "usable_1420mm": {
+  "pans_67": 21,
+  "36x24_38": 37,
+  "mixed_half": 27
+ },
+ "usable_1460mm": {
+  "pans_67": 21,
+  "36x24_38": 38,
+  "mixed_half": 27
+ },
+ "takeup_diameter_after_1000mm": 19.35,
+ "takeup_diameter_after_1500mm": 21.53,
+ "takeup_diameter_after_1650mm": 22.14
+}
+{1: (1285, 835), 10: (962, 512), 50: (821, 371), 100: (774, 324), 500: (690, 240)}
+{
+ "EBL_mm": 56.0,
+ "Mamiya_Press_EBL_mm (60 x 0.66)": 39.6,
+ "Leica_M_0.72_EBL_mm": 49.9,
+ "30/5.6 c=0.03": {
+  "required_dioptre": 0.1867,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 104.3
+ },
+ "30/5.6 c=0.015": {
+  "required_dioptre": 0.0933,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 52.2
+ },
+ "45/4 c=0.03": {
+  "required_dioptre": 0.0593,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 33.1
+ },
+ "45/4 c=0.015": {
+  "required_dioptre": 0.0296,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 16.6
+ },
+ "50/6.3 c=0.03": {
+  "required_dioptre": 0.0756,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 42.3
+ },
+ "50/6.3 c=0.015": {
+  "required_dioptre": 0.0378,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 21.1
+ },
+ "90/4 c=0.03": {
+  "required_dioptre": 0.0148,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 8.3
+ },
+ "90/4 c=0.015": {
+  "required_dioptre": 0.0074,
+  "RF_resolution_dioptre_1arcmin": 0.0052,
+  "RF_resolution_dioptre_20arcsec_vernier": 0.0017,
+  "allowed_tip_error_um (20 mm arm, 0.559 mm/dioptre)": 4.1
+ }
+}
+{
+ "65x24": {
+  "diagonal_mm": 69.29,
+  "required_IC_with_1mm_decentre_and_2mm_margin": 73.3,
+  "30mm": {
+   "corner_field_deg": 49.1,
+   "cos4_corner_EV": -2.45,
+   "horizontal_FOV_deg": 94.6
+  },
+  "45mm": {
+   "corner_field_deg": 37.6,
+   "cos4_corner_EV": -1.34,
+   "horizontal_FOV_deg": 71.7
+  },
+  "50mm": {
+   "corner_field_deg": 34.7,
+   "cos4_corner_EV": -1.13,
+   "horizontal_FOV_deg": 66.0
+  },
+  "55mm": {
+   "corner_field_deg": 32.2,
+   "cos4_corner_EV": -0.96,
+   "horizontal_FOV_deg": 61.2
+  },
+  "90mm": {
+   "corner_field_deg": 21.1,
+   "cos4_corner_EV": -0.4,
+   "horizontal_FOV_deg": 39.7
+  }
+ },
+ "36x24": {
+  "diagonal_mm": 43.27,
+  "required_IC_with_1mm_decentre_and_2mm_margin": 47.3,
+  "30mm": {
+   "corner_field_deg": 35.8,
+   "cos4_corner_EV": -1.21,
+   "horizontal_FOV_deg": 61.9
+  },
+  "45mm": {
+   "corner_field_deg": 25.7,
+   "cos4_corner_EV": -0.6,
+   "horizontal_FOV_deg": 43.6
+  },
+  "50mm": {
+   "corner_field_deg": 23.4,
+   "cos4_corner_EV": -0.5,
+   "horizontal_FOV_deg": 39.6
+  },
+  "55mm": {
+   "corner_field_deg": 21.5,
+   "cos4_corner_EV": -0.42,
+   "horizontal_FOV_deg": 36.2
+  },
+  "90mm": {
+   "corner_field_deg": 13.5,
+   "cos4_corner_EV": -0.16,
+   "horizontal_FOV_deg": 22.6
+  }
+ }
+}
