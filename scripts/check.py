@@ -14,6 +14,6 @@ for path in ("build07/audit.py","manufacture/cost.py"):
 with tempfile.TemporaryDirectory() as output:
     subprocess.run([sys.executable,"manufacture/gate.py"],cwd=root,check=True,
                    env={**os.environ,"OPENPAN_CHECK_OUT":output})
-    for script in ("classic/build.py", "classic/drawing.py"):
+    for script in ("classic/build.py", "classic/drawing.py", "classic/fixture.py"):
         subprocess.run([sys.executable,script],cwd=root,check=True,
                        env={**os.environ,"OPENPAN_CHECK_OUT":output})
