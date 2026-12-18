@@ -1,10 +1,16 @@
-# OpenPan
+# OpenPan Classic
 
-An open hardware project for a repairable 35 mm film rangefinder that can switch between **65 × 24 mm** panoramas and **36 × 24 mm** frames on one roll.
+A repairable, dedicated **65 × 24 mm** panoramic camera for 135 film. The goal is a low rectangular body, a single panoramic finder, manual scale focus, mechanical wind and rewind, and a battery-independent shutter.
+
+**0.9 engineering trial** · [Classic drawings, checks and build sequence](classic/README.md) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+
+No physical roll has been verified. Start with the Classic gate. The earlier switchable cameras and two-sheet trial below remain reference designs.
+
+## Earlier prototypes
 
 **OpenPan 0.8 · manufacturing trial.** A fixed 65 × 24 mm prototype tests a two-sheet film gate against a machined alternative. The sub-$500 body target remains unverified. No physical roll has been tested.
 
-[Start the build](manufacture/README.md) · [Manual STEP](manufacture/out/manual.step) · [Quote worksheet](manufacture/quotes.csv) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
+[0.8 trial](manufacture/README.md) · [Manual STEP](manufacture/out/manual.step) · [Quote worksheet](manufacture/quotes.csv) · [Roadmap](ROADMAP.md) · [Contribute](CONTRIBUTING.md)
 
 The 0.8 chassis and gate use a new M2.5 pattern. Use this pair together. The 0.7 instructions still cover film handling, calibration and donor inspection.
 
