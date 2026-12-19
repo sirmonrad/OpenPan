@@ -1,5 +1,7 @@
 # OpenPan Classic 0.9 · bench pack
 
+[Handheld mockups, finder comparison and print files](handling.md)
+
 A fixed 65 × 24 mm back for 135 film. Keep the low rectangular silhouette, single finder, knurled wind control, manual rewind and removable rear door. The current CAD tests the film path. The handheld enclosure is still in development.
 
 ## 1 · Inspect the gate
